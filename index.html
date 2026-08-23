@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Boye Digital: We Build Systems That Sell</title>
-<meta name="description" content="Boye Digital builds the complete marketing system, offer, funnel, traffic and follow-up, that turns scattered effort into steady sales. Built for Nigerian businesses.">
+<meta name="description" content="Boye Digital builds the complete marketing system that turns scattered effort into steady sales. Start with a free teardown of your marketing, no cost, no obligation. Built for Nigerian businesses.">
 <meta name="theme-color" content="#0B1524">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1524'/%3E%3Crect x='5' y='6' width='22' height='3.2' fill='%23EC6A1E'/%3E%3Crect x='8.2' y='11' width='15.6' height='3.2' fill='%23EC6A1E'/%3E%3Cpath d='M11 16 L21 16 L17 23 L17 26 L15 26 L15 23 Z' fill='%23EC6A1E'/%3E%3C/svg%3E">
 
 <!-- DEPLOY STEP: patch og:url and og:image with the live absolute URL before zipping -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Boye Digital: We Build Systems That Sell">
-<meta property="og:description" content="Marketing that turns scattered effort into steady sales. Built for Nigerian businesses.">
+<meta property="og:description" content="Marketing that turns scattered effort into steady sales. Start with a free teardown. Built for Nigerian businesses.">
 <meta property="og:url" content="https://boye-digital-ng.netlify.app/">
 <meta property="og:image" content="https://boye-digital-ng.netlify.app/assets/hero-ending.jpg">
 
@@ -216,6 +216,35 @@ main{position:relative;z-index:1;background:var(--canvas);
 .step p{color:var(--text-secondary);font-size:.96rem;margin-top:3px}
 .tag{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:99px;
   background:var(--accent-muted);color:var(--accent);border:1px solid var(--line)}
+.tag.free{background:rgba(90,200,120,.14);color:#7BD69B;border-color:rgba(90,200,120,.34)}
+.step .ng{margin-top:10px;padding-left:12px;border-left:2px solid var(--accent-muted);color:var(--text-dim);font-size:.88rem;line-height:1.6}
+.step .ng b{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:2px;font-weight:400}
+.step.zero{background:linear-gradient(90deg,rgba(236,106,30,.13),rgba(236,106,30,.03));border-color:var(--line)}
+
+/* teardown feature */
+.teardown-box{background:linear-gradient(135deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:20px;
+  padding:clamp(28px,5vw,52px);position:relative;overflow:hidden}
+.teardown-box::after{content:"";position:absolute;left:-70px;bottom:-70px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,rgba(236,106,30,.16),transparent 65%);pointer-events:none}
+.td-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start;position:relative}
+@media (max-width:860px){.td-grid{grid-template-columns:1fr;gap:26px}}
+.td-list{list-style:none;display:grid;gap:12px}
+.td-list li{display:flex;gap:12px;align-items:flex-start;font-size:.97rem;color:var(--text-secondary);line-height:1.55}
+.td-list .tick{width:20px;height:20px;min-width:20px;border-radius:50%;background:var(--accent-muted);border:1px solid var(--line);
+  display:grid;place-items:center;margin-top:2px}
+.td-list .tick svg{width:11px;height:11px}
+.td-note{margin-top:26px;font-size:.92rem;color:var(--text-dim)}
+
+/* how we move forward */
+.moves{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;counter-reset:mv}
+@media (max-width:880px){.moves{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.moves{grid-template-columns:1fr}}
+.mv{background:var(--panel);border:1px solid var(--hair);border-radius:14px;padding:22px;position:relative;
+  transition:transform .4s var(--ease),border-color .4s var(--ease)}
+.mv:hover{transform:translateY(-4px);border-color:var(--line)}
+.mv .n{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;color:var(--accent);margin-bottom:10px}
+.mv h3{font-family:var(--font-display);font-weight:600;font-size:1.05rem;margin-bottom:6px}
+.mv p{color:var(--text-secondary);font-size:.9rem;line-height:1.55}
 
 /* build interaction */
 .builder{margin-top:30px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
@@ -271,6 +300,8 @@ main{position:relative;z-index:1;background:var(--canvas);
 .cta .lede{margin-inline:auto}
 .cta .row{margin-top:36px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .form{margin:40px auto 0;max-width:520px;text-align:left;background:var(--panel);border:1px solid var(--hair);border-radius:18px;padding:26px}
+.form-title{font-family:var(--font-display);font-weight:600;font-size:1.15rem;margin-bottom:18px}
+.form-note{margin-top:12px;font-size:.82rem;color:var(--text-dim);text-align:center}
 .form label{display:block;font-size:.85rem;color:var(--text-secondary);margin:0 0 6px 2px}
 .form input,.form textarea{width:100%;padding:12px 14px;border-radius:10px;background:var(--canvas-2);border:1px solid var(--hair);
   color:var(--text-primary);font:inherit;margin-bottom:16px;transition:border-color .3s var(--ease)}
@@ -344,10 +375,10 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
   </a>
   <div class="nav-links">
     <a href="#problem">The Problem</a>
+    <a href="#teardown">Free Teardown</a>
     <a href="#method">The Method</a>
     <a href="#bizlaunch">BizLaunch</a>
-    <a href="#about">About</a>
-    <a class="nav-cta" href="https://www.boyedigital.com.ng/service-booking" target="_blank" rel="noopener">Book a call</a>
+    <a class="nav-cta" href="#book">Get my free teardown</a>
   </div>
 </nav>
 
@@ -375,10 +406,10 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
         <div class="band settle e-settle" data-a="0.72" data-b="1" data-last="1">
           <div class="inner">
             <div class="line" data-text="We build systems that sell."></div>
-            <p class="sub">Marketing that turns scattered effort into steady sales. Built for Nigerian businesses.</p>
+            <p class="sub">Marketing that turns scattered effort into steady sales. We prove it before you pay, starting with a free teardown.</p>
             <div class="row">
-              <a class="btn btn-primary" href="https://www.boyedigital.com.ng/service-booking" target="_blank" rel="noopener">Book a free call</a>
-              <a class="btn btn-ghost" href="#method">See how it works</a>
+              <a class="btn btn-primary" href="#book">Get my free teardown</a>
+              <a class="btn btn-ghost" href="#method">See the 9 steps</a>
             </div>
           </div>
         </div>
@@ -414,13 +445,43 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
       </div>
     </section>
 
+    <!-- ========== THE TEARDOWN (STEP 00) ========== -->
+    <section class="section" id="teardown">
+      <div class="container">
+        <div class="teardown-box reveal">
+          <div class="td-grid">
+            <div>
+              <p class="kicker">Step 00 · Starts free</p>
+              <h2 class="h2">See the gaps before you spend a naira, or sign anything.</h2>
+              <p class="lede">Before we ask you to build, or to pay, we do the first step of the work for you, free. We study how your business shows up online right now and hand you a short, honest teardown: what is already working, the biggest gaps quietly costing you sales, and exactly what we would change first.</p>
+              <p class="lede">This is diagnosis before treatment. A doctor who prescribes before examining is guessing, and so is a marketer who pitches a package before looking at your actual funnel. The teardown is yours to keep and act on even if we never work together.</p>
+              <div class="row" style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap">
+                <a class="btn btn-primary" href="#book">Get my free teardown</a>
+              </div>
+            </div>
+            <div>
+              <p class="kicker">What you get, at no cost</p>
+              <ul class="td-list">
+                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>A review of your website, social pages, ads, and enquiry flow, seen the way a real customer sees them</span></li>
+                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>What is genuinely working in your marketing, named honestly</span></li>
+                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>The three gaps costing you the most sales, mapped to this framework</span></li>
+                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>The first three changes we would make, and the effect we expect on your cost per lead</span></li>
+                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>Delivered as a short written teardown. No obligation to continue</span></li>
+              </ul>
+              <p class="td-note">Most agencies in Nigeria lead with a proposal and a deposit request. We lead with proof. If the free teardown is sharp and specific, you already know the paid work will be.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ========== METHOD ========== -->
     <section class="section" id="method">
       <div class="container">
         <div class="reveal">
           <p class="kicker">The Boye Digital method</p>
-          <h2 class="h2">An 8-step system, built in the right order.</h2>
-          <p class="lede">We do not run ads first and ask questions later. We build the whole system, foundation, offer, funnel, content, traffic, in sequence, so every naira you spend works as hard as it can.</p>
+          <h2 class="h2">A 9-step system, built in the right order.</h2>
+          <p class="lede">We do not run ads first and ask questions later. We do not even ask for payment first. We start by showing you exactly what is broken, free, then build the whole system, foundation, offer, funnel, content, traffic, in sequence, so every naira you spend works as hard as it can.</p>
         </div>
 
         <div class="builder reveal">
@@ -433,14 +494,24 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
         <div class="method-wrap">
           <svg class="lattice" id="lattice" preserveAspectRatio="none" aria-hidden="true"></svg>
           <div class="steps" id="steps">
-            <div class="step live"><div class="node">1</div><div><h3>Business &amp; Market Foundation</h3><p>We define exactly who you sell to, what problem you solve, and where the opportunity is. Every decision after this is built on that clarity.</p></div></div>
-            <div class="step"><div class="node">2</div><div><h3>Offer Creation <span class="tag">Critical step</span></h3><p>We build your Grand Slam Offer: the value stack that makes saying no feel like a mistake. Product, bonuses, guarantee, price, urgency, all before a single ad runs.</p></div></div>
-            <div class="step"><div class="node">3</div><div><h3>Digital Infrastructure</h3><p>The technical backbone: landing pages, Meta Pixel, email, WhatsApp Business, payment gateway, analytics. Tested before any traffic is sent.</p></div></div>
-            <div class="step"><div class="node">4</div><div><h3>Front-End Funnel Build <span class="tag">Critical step</span></h3><p>The full customer journey: lead magnet, opt-in, bridge, sales page, checkout, thank-you. Every page has one job.</p></div></div>
-            <div class="step"><div class="node">5</div><div><h3>Content &amp; Messaging</h3><p>Your brand voice, content pillars, and the messages that land with a Nigerian audience. Then a 30-day calendar and your nurture sequences.</p></div></div>
-            <div class="step"><div class="node">6</div><div><h3>Channel Selection &amp; Traffic</h3><p>The right channels for your goals, then targeted campaigns, starting with Meta Ads and WhatsApp, the highest-impact channels in Nigeria today.</p></div></div>
-            <div class="step"><div class="node">7</div><div><h3>Launch, Test &amp; Analyse</h3><p>We launch data-first: tracking cost per lead, click rate, and cost per sale weekly. We test and document what works before scaling.</p></div></div>
-            <div class="step"><div class="node">8</div><div><h3>Optimise &amp; Scale</h3><p>We cut what does not work, double down on winners, build lookalike audiences from your buyers, and scale with confidence backed by real data.</p></div></div>
+            <div class="step zero live"><div class="node">00</div><div><h3>The Teardown <span class="tag free">Starts free</span></h3><p>See the gaps before you spend a naira. We study how your business shows up online right now and hand you a short, honest teardown of what is working and what is costing you sales.</p>
+              <p class="ng"><b>In Nigeria</b>Most agencies lead with a proposal and a deposit request. We lead with proof. Value first, always.</p></div></div>
+            <div class="step"><div class="node">01</div><div><h3>Business &amp; Market Foundation</h3><p>Know exactly who you are serving before anything else. We define your ideal customer with precision, their fears, desires, and daily reality, then map the competition to find the gap your business can own.</p>
+              <p class="ng"><b>In Nigeria</b>Many owners try to sell to everyone, which means they reach nobody. Clarity on your customer is the bedrock everything else is built on.</p></div></div>
+            <div class="step"><div class="node">02</div><div><h3>Offer Creation <span class="tag">Critical step</span></h3><p>Your offer is the engine. Marketing is just the fuel. We build the core deliverable, bonuses that remove every obstacle, a guarantee that kills risk, the right price, and a real reason to act now.</p>
+              <p class="ng"><b>In Nigeria</b>This is where most businesses fail. They run ads for a product nobody has a reason to choose. Your offer must make saying no feel like a mistake.</p></div></div>
+            <div class="step"><div class="node">03</div><div><h3>Digital Infrastructure</h3><p>This is the plumbing. Landing page, Meta Pixel, email platform, WhatsApp Business, payment gateway, CRM, all connected and tested before a single ad runs.</p>
+              <p class="ng"><b>In Nigeria</b>Boosting posts before the pixel is installed or the checkout is tested is water poured into a broken bucket. Build the bucket first.</p></div></div>
+            <div class="step"><div class="node">04</div><div><h3>Front-End Funnel Build <span class="tag">Critical step</span></h3><p>A funnel is a designed path where every page has one job. Lead magnet earns attention, opt-in captures contact, bridge warms them up, sales page converts, checkout collects, thank-you opens the next door.</p>
+              <p class="ng"><b>In Nigeria</b>Sending ad traffic straight to a WhatsApp number asks strangers to trust you with money before they know you. The funnel builds that trust, step by step.</p></div></div>
+            <div class="step"><div class="node">05</div><div><h3>Content &amp; Messaging Strategy</h3><p>We define your brand voice, choose your content pillars, map messages to funnel stages, build a 30-day calendar, and write your nurture sequences. Consistency beats virality, especially at the start.</p>
+              <p class="ng"><b>In Nigeria</b>Generic content gets ignored. Copy-pasted Western templates do not land here. Speak to the person, not the market.</p></div></div>
+            <div class="step"><div class="node">06</div><div><h3>Channel Selection &amp; Traffic</h3><p>We choose channels based on where your audience actually lives, set a realistic starting budget, launch controlled campaigns, and define clear kill criteria before a single ad runs.</p>
+              <p class="ng"><b>In Nigeria</b>Meta Ads is the highest-impact paid channel right now, and WhatsApp is where conversions happen. Master those two before touching anything else.</p></div></div>
+            <div class="step"><div class="node">07</div><div><h3>Launch, Test &amp; Analyse</h3><p>We launch to gather real data from real people, tracking cost per lead, click rate, opt-in rate, and cost per sale. We test one variable at a time and document every learning.</p>
+              <p class="ng"><b>In Nigeria</b>Waiting for the perfect creative costs real money. Launch with what you have, measure everything, improve fast. Data beats opinion.</p></div></div>
+            <div class="step"><div class="node">08</div><div><h3>Optimise &amp; Scale</h3><p>We cut underperformers, double the winners, launch lookalike audiences from your buyers, improve conversion rates, and build the SOPs that let the system run without a decision every hour.</p>
+              <p class="ng"><b>In Nigeria</b>Scaling a broken funnel just loses money faster. Prove the system at a small budget first, then scale the winner.</p></div></div>
           </div>
         </div>
       </div>
@@ -519,8 +590,12 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
         </div>
         <div class="faq" id="faqList">
           <div class="q">
+            <button aria-expanded="false"><span>Is the teardown really free? What is the catch?</span><span class="plus" aria-hidden="true">+</span></button>
+            <div class="ans"><p>There is no catch. We look at your marketing, write up what we find, and send it to you. It is yours to keep and act on even if we never work together. We do it because if the free work is sharp and specific, you already know the paid work will be.</p></div>
+          </div>
+          <div class="q">
             <button aria-expanded="false"><span>I have wasted money on ads before. How is this different?</span><span class="plus" aria-hidden="true">+</span></button>
-            <div class="ans"><p>You were likely boosting posts with no system behind them, paying for likes instead of customers. We build the offer and funnel first, so the ads finally have somewhere to send people who are ready to buy.</p></div>
+            <div class="ans"><p>You were likely boosting posts with no system behind them, paying for likes instead of customers. We build the offer and funnel first, so the ads finally have somewhere to send people who are ready to buy. And you see our thinking in the free teardown before any money changes hands.</p></div>
           </div>
           <div class="q">
             <button aria-expanded="false"><span>Will this work for my kind of business?</span><span class="plus" aria-hidden="true">+</span></button>
@@ -528,7 +603,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
           </div>
           <div class="q">
             <button aria-expanded="false"><span>How much does it cost?</span><span class="plus" aria-hidden="true">+</span></button>
-            <div class="ans"><p>The done-for-you build and first three months start around ₦470,000, with ad spend paid separately to Meta. On the call we scope what your business actually needs, no pressure.</p></div>
+            <div class="ans"><p>The done-for-you build and first three months start around ₦470,000, with ad spend paid separately to Meta. But you do not decide that first. You start with the free teardown, then a call, then a plan priced for your business. No pressure at any step.</p></div>
           </div>
           <div class="q">
             <button aria-expanded="false"><span>How fast will I see results?</span><span class="plus" aria-hidden="true">+</span></button>
@@ -542,29 +617,49 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
       </div>
     </section>
 
+    <!-- ========== HOW WE MOVE FORWARD ========== -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="reveal">
+          <p class="kicker">How we move forward</p>
+          <h2 class="h2">Four steps, and the first one costs nothing.</h2>
+        </div>
+        <div class="moves stagger">
+          <div class="mv"><div class="n">01</div><h3>Start with a free teardown</h3><p>No cost, no obligation. We map your current marketing and show you the three biggest gaps. It is yours to keep.</p></div>
+          <div class="mv"><div class="n">02</div><h3>Book your strategy call</h3><p>A short call to walk through what we found and where the biggest wins are. Still no pitch unless you want one.</p></div>
+          <div class="mv"><div class="n">03</div><h3>Get your custom build plan</h3><p>If it is a fit, we send a plan built for your business, your offer, and your budget, with a simple agreement.</p></div>
+          <div class="mv"><div class="n">04</div><h3>Approve and begin</h3><p>A deposit secures your start date and we begin immediately. Your kickoff call happens within 48 hours.</p></div>
+        </div>
+      </div>
+    </section>
+
     <!-- ========== BOOK / CTA ========== -->
     <section class="section cta" id="book">
       <div class="container">
         <div class="reveal">
           <p class="kicker">Let's build your system</p>
-          <h2 class="h2">Book a free strategy call.</h2>
-          <p class="lede">Tell us where your business is now. We will show you the system that gets it selling consistently. No jargon, no pressure.</p>
+          <h2 class="h2">Let us prove it before you pay for it.</h2>
+          <p class="lede">Tell us where your business is now and we will send back a free teardown: what is working, the gaps costing you sales, and what we would change first. Most Nigerian businesses are one system away from consistent growth.</p>
           <div class="row">
-            <a class="btn btn-primary" href="https://www.boyedigital.com.ng/service-booking" target="_blank" rel="noopener">Book a free call</a>
             <a class="btn btn-ghost" id="waBtn" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            <a class="btn btn-ghost" href="https://www.boyedigital.com.ng/service-booking" target="_blank" rel="noopener">Book a strategy call</a>
           </div>
         </div>
         <form class="form reveal" id="leadForm" novalidate>
           <div class="fields">
+            <p class="form-title">Request your free teardown</p>
             <label for="f-name">Your name</label>
             <input id="f-name" name="name" type="text" placeholder="e.g. Amina O." required>
             <label for="f-contact">WhatsApp number or email</label>
             <input id="f-contact" name="contact" type="text" placeholder="How should we reach you?" required>
+            <label for="f-site">Your website or social page</label>
+            <input id="f-site" name="site" type="text" placeholder="So we know where to look">
             <label for="f-biz">One line about your business</label>
             <textarea id="f-biz" name="business" placeholder="What do you sell, and where are you stuck?"></textarea>
-            <button class="btn btn-primary" type="submit" style="width:100%">Request my call</button>
+            <button class="btn btn-primary" type="submit" style="width:100%">Send my free teardown request</button>
+            <p class="form-note">No cost, no obligation. We reply within one business day.</p>
           </div>
-          <div class="success" role="status">WhatsApp is opening with your details. Just hit send and we will take it from there. ✓</div>
+          <div class="success" role="status">WhatsApp is opening with your details. Just hit send and your free teardown is on its way. ✓</div>
         </form>
       </div>
     </section>
@@ -581,10 +676,12 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
           <p class="foot-tag">From click to client. We build your sales machine.</p>
         </div>
         <div class="foot-links">
-          <a href="#problem">The Problem</a>
+          <a href="#teardown">Free Teardown</a>
           <a href="#method">The Method</a>
+          <a href="#process">How It Works</a>
           <a href="#bizlaunch">BizLaunch</a>
           <a href="#about">About</a>
+          <a href="https://www.boyedigital.com.ng/service-booking" target="_blank" rel="noopener">Book a call</a>
           <a href="https://wa.me/2347038525302" target="_blank" rel="noopener">WhatsApp</a>
           <a href="mailto:boyeintegrated@gmail.com">Email</a>
         </div>
@@ -604,7 +701,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
 
   /* ---------- config ---------- */
   var WA_NUMBER = '2347038525302'; // Boye Digital WhatsApp
-  var WA_TEXT = encodeURIComponent("Hi Boye Digital, I'd like to book a free strategy call about my business.");
+  var WA_TEXT = encodeURIComponent("Hi Boye Digital, I'd like my free teardown. Here is my business:");
   var wa = document.getElementById('waBtn');
   if(wa) wa.href = 'https://wa.me/'+WA_NUMBER+'?text='+WA_TEXT;
 
@@ -854,10 +951,11 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
   var form=document.getElementById('leadForm');
   if(form) form.addEventListener('submit',function(e){
     e.preventDefault();
-    var name=form.querySelector('#f-name').value.trim(), contact=form.querySelector('#f-contact').value.trim(), biz=form.querySelector('#f-biz').value.trim();
+    var name=form.querySelector('#f-name').value.trim(), contact=form.querySelector('#f-contact').value.trim(),
+        site=form.querySelector('#f-site').value.trim(), biz=form.querySelector('#f-biz').value.trim();
     if(!name||!contact){ form.querySelector('#f-name').focus(); return; }
     // no backend: hand the lead straight to WhatsApp with the details prefilled
-    var msg="Hi Boye Digital, I'd like to book a free strategy call.%0A%0AName: "+encodeURIComponent(name)+"%0AReach me: "+encodeURIComponent(contact)+(biz?"%0AMy business: "+encodeURIComponent(biz):"");
+    var msg="Hi Boye Digital, I'd like my free teardown.%0A%0AName: "+encodeURIComponent(name)+"%0AReach me: "+encodeURIComponent(contact)+(site?"%0AMy page: "+encodeURIComponent(site):"")+(biz?"%0AMy business: "+encodeURIComponent(biz):"");
     window.open('https://wa.me/'+WA_NUMBER+'?text='+msg,'_blank','noopener');
     form.classList.add('sent');
   });
