@@ -1,7 +1,6 @@
 # Static site: nothing to build, publish the repo root as-is.
 [build]
   publish = "."
-  command = ""
 
 # Long cache for the hero video and stills (their names change only when we replace them).
 [[headers]]
