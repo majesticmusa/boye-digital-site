@@ -1,0 +1,16 @@
+# Static site: nothing to build, publish the repo root as-is.
+[build]
+  publish = "."
+  command = ""
+
+# Long cache for the hero video and stills (their names change only when we replace them).
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+# The page itself must always be fresh so updates show immediately.
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
