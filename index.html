@@ -235,6 +235,39 @@ main{position:relative;z-index:1;background:var(--canvas);
 .td-list .tick svg{width:11px;height:11px}
 .td-note{margin-top:26px;font-size:.92rem;color:var(--text-dim)}
 
+/* the offer */
+.offer-wrap{background:linear-gradient(135deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:20px;
+  padding:clamp(24px,4vw,44px);position:relative;overflow:hidden}
+.offer-wrap::after{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(236,106,30,.15),transparent 65%);pointer-events:none}
+.offer-top{display:flex;justify-content:space-between;align-items:flex-start;gap:28px;flex-wrap:wrap;position:relative}
+.offer-top .tx{max-width:56ch}
+.price-tag{background:var(--canvas-2);border:1px solid var(--line);border-radius:16px;padding:18px 24px;text-align:center;flex-shrink:0}
+.price-tag .lab{font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim)}
+.price-tag .amt{font-family:var(--font-display);font-weight:700;font-size:clamp(1.9rem,4vw,2.5rem);color:var(--accent);
+  line-height:1.1;margin-top:6px;font-variant-numeric:tabular-nums}
+.price-tag .sub{font-size:.8rem;color:var(--text-secondary);margin-top:4px}
+
+.systems{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px;position:relative}
+@media (max-width:940px){.systems{grid-template-columns:1fr}}
+.sys{background:var(--canvas-2);border:1px solid var(--hair);border-radius:14px;padding:22px;
+  transition:transform .4s var(--ease),border-color .4s var(--ease)}
+.sys:hover{transform:translateY(-4px);border-color:var(--line)}
+.sys.bonus{border-color:var(--line);background:linear-gradient(180deg,rgba(236,106,30,.08),var(--canvas-2))}
+.sys-kick{font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:9px}
+.sys h3{font-family:var(--font-display);font-weight:600;font-size:1.12rem;line-height:1.25}
+.sys .count{display:inline-block;font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;
+  padding:3px 9px;border-radius:99px;background:var(--accent-muted);color:var(--accent);margin-top:9px}
+.sys .blurb{color:var(--text-secondary);font-size:.9rem;margin-top:12px;line-height:1.55}
+.sys ul{list-style:none;margin-top:16px;display:grid;gap:9px;padding-top:15px;border-top:1px solid var(--hair)}
+.sys li{display:flex;gap:9px;align-items:flex-start;font-size:.88rem;line-height:1.5;color:var(--text-primary)}
+.sys li .n{font-family:var(--font-mono);font-size:10px;color:var(--accent);flex-shrink:0;margin-top:3px;min-width:15px}
+.sys li .tick{color:var(--accent);flex-shrink:0;margin-top:2px;font-size:.85rem}
+.sys li span.it{color:var(--text-secondary)}
+.sys li b{font-weight:500;color:var(--text-primary);display:block}
+.offer-foot{margin-top:30px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;position:relative}
+.offer-foot .note{color:var(--text-secondary);font-size:.92rem;max-width:52ch}
+
 /* how we move forward */
 .moves{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;counter-reset:mv}
 @media (max-width:880px){.moves{grid-template-columns:1fr 1fr}}
@@ -374,9 +407,9 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
     <span class="brand-name">Boye Digital</span>
   </a>
   <div class="nav-links">
-    <a href="#problem">The Problem</a>
     <a href="#teardown">Free Teardown</a>
     <a href="#method">The Method</a>
+    <a href="#offer">The Offer</a>
     <a href="#bizlaunch">BizLaunch</a>
     <a class="nav-cta" href="#book">Get my free teardown</a>
   </div>
@@ -518,21 +551,82 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
     </section>
 
     <!-- ========== DELIVERABLES ========== -->
-    <section class="section" id="deliverables">
+    <section class="section" id="offer">
       <div class="container">
-        <div class="reveal">
-          <p class="kicker">What we build with you</p>
-          <h2 class="h2">Everything your system needs, done and handed over.</h2>
+        <div class="reveal" style="margin-bottom:34px">
+          <p class="kicker">Done-with-you package</p>
+          <h2 class="h2">Most businesses do not have a traffic problem. They have an offer problem.</h2>
+          <p class="lede">When the offer is vague, every ad costs more, every sales page works harder, and every maybe walks away. This package fixes the root: first we make the offer undeniable, then we build the exact funnel to put it in front of buyers.</p>
         </div>
-        <div class="deliv stagger">
-          <div class="d"><span class="dot"></span>Customer Avatar Document</div>
-          <div class="d"><span class="dot"></span>Grand Slam Offer Build</div>
-          <div class="d"><span class="dot"></span>Full Front-End Funnel</div>
-          <div class="d"><span class="dot"></span>Meta Pixel &amp; Tracking</div>
-          <div class="d"><span class="dot"></span>30-Day Content Calendar</div>
-          <div class="d"><span class="dot"></span>Email &amp; WhatsApp Nurture</div>
-          <div class="d"><span class="dot"></span>Meta Ads Campaign Setup</div>
-          <div class="d"><span class="dot"></span>Weekly Performance Reports</div>
+
+        <div class="offer-wrap reveal">
+          <div class="offer-top">
+            <div class="tx">
+              <p class="kicker">The Offer Clarity Build</p>
+              <h2 class="h2" style="font-size:clamp(1.6rem,3.2vw,2.3rem)">Get an offer so clear it sells itself.</h2>
+              <p class="lede" style="margin-top:14px">We turn a confusing, hard-to-explain offer into a sharpened Grand Slam Offer, and a complete front-end funnel that converts strangers into buyers. Three systems that normally take a strategist, a funnel builder, and a content team, delivered together in one sprint.</p>
+            </div>
+            <div class="price-tag">
+              <div class="lab">Your investment</div>
+              <div class="amt">&#8358;70,000</div>
+              <div class="sub">One flat fee</div>
+            </div>
+          </div>
+
+          <div class="systems">
+            <div class="sys">
+              <p class="sys-kick">System 01 &middot; Positioning</p>
+              <h3>Offer Clarity Deliverables</h3>
+              <span class="count">6 deliverables</span>
+              <p class="blurb">The strategic foundation. We define exactly who you serve, why you win, and how to package it into an offer people cannot say no to.</p>
+              <ul>
+                <li><span class="n">01</span><span><b>Customer Avatar Document</b><span class="it">Their pains, desires, objections, and buying triggers.</span></span></li>
+                <li><span class="n">02</span><span><b>Competitive Gap Analysis</b><span class="it">Where rivals are weak and what space is open for you.</span></span></li>
+                <li><span class="n">03</span><span><b>Grand Slam Offer Build</b><span class="it">Your offer restructured for an easy yes.</span></span></li>
+                <li><span class="n">04</span><span><b>Value Proposition Statement</b><span class="it">One sharp line: who it is for, why it matters.</span></span></li>
+                <li><span class="n">05</span><span><b>Offer One-Pager</b><span class="it">Your whole offer on a page, ready to pitch.</span></span></li>
+                <li><span class="n">06</span><span><b>14-Day Implementation Support</b><span class="it">Two weeks of hands-on guidance to put it in motion.</span></span></li>
+              </ul>
+            </div>
+
+            <div class="sys">
+              <p class="sys-kick">System 02 &middot; Conversion</p>
+              <h3>Funnel Build Sprint</h3>
+              <span class="count">10 assets built</span>
+              <p class="blurb">A complete front-end system, designed, connected, and installed so it is ready to take orders the day it goes live.</p>
+              <ul>
+                <li><span class="tick">&#10003;</span><span>Lead magnet creation</span></li>
+                <li><span class="tick">&#10003;</span><span>Opt-in page</span></li>
+                <li><span class="tick">&#10003;</span><span>Bridge and thank-you page</span></li>
+                <li><span class="tick">&#10003;</span><span>Sales page</span></li>
+                <li><span class="tick">&#10003;</span><span>Checkout page and order bump</span></li>
+                <li><span class="tick">&#10003;</span><span>Post-purchase thank-you page</span></li>
+                <li><span class="tick">&#10003;</span><span>Meta Pixel installation</span></li>
+                <li><span class="tick">&#10003;</span><span>Email platform configuration</span></li>
+                <li><span class="tick">&#10003;</span><span>7-day email sequence</span></li>
+                <li><span class="tick">&#10003;</span><span>30-day content calendar</span></li>
+              </ul>
+            </div>
+
+            <div class="sys bonus">
+              <p class="sys-kick">Included bonus</p>
+              <h3>AI Personal Assistant</h3>
+              <span class="count">5 tools</span>
+              <p class="blurb">A head start on the work that never stops, so you keep producing after the sprint ends.</p>
+              <ul>
+                <li><span class="n">01</span><span><b>Script Writing</b><span class="it">Ad copy, email copy, and short-form scripts.</span></span></li>
+                <li><span class="n">02</span><span><b>Funnel Design Assistant</b><span class="it">On-demand help shaping your funnel pages.</span></span></li>
+                <li><span class="n">03</span><span><b>Content Calendar</b><span class="it">A steady plan of what to post and when.</span></span></li>
+                <li><span class="n">04</span><span><b>Social Media Post Design</b><span class="it">On-brand post concepts ready to publish.</span></span></li>
+                <li><span class="n">05</span><span><b>Competitive Gap Analyst</b><span class="it">Ongoing reads on where rivals leave openings.</span></span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="offer-foot">
+            <p class="note">Spots are limited each month so every build gets full attention. Reach out to claim yours and we will get started.</p>
+            <a class="btn btn-primary" id="claimBtn" href="#book">Claim your build</a>
+          </div>
         </div>
       </div>
     </section>
@@ -603,7 +697,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
           </div>
           <div class="q">
             <button aria-expanded="false"><span>How much does it cost?</span><span class="plus" aria-hidden="true">+</span></button>
-            <div class="ans"><p>The done-for-you build and first three months start around ₦470,000, with ad spend paid separately to Meta. But you do not decide that first. You start with the free teardown, then a call, then a plan priced for your business. No pressure at any step.</p></div>
+            <div class="ans"><p>Two ways in. The Offer Clarity Build is ₦70,000 flat: we sharpen your offer and build your full front-end funnel with you. The done-for-you build with three months of managed ads starts around ₦470,000, with ad spend paid separately to Meta. Either way you start with the free teardown, so you see how we think before you decide.</p></div>
           </div>
           <div class="q">
             <button aria-expanded="false"><span>How fast will I see results?</span><span class="plus" aria-hidden="true">+</span></button>
@@ -678,6 +772,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
         <div class="foot-links">
           <a href="#teardown">Free Teardown</a>
           <a href="#method">The Method</a>
+          <a href="#offer">The Offer</a>
           <a href="#process">How It Works</a>
           <a href="#bizlaunch">BizLaunch</a>
           <a href="#about">About</a>
@@ -704,6 +799,11 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
   var WA_TEXT = encodeURIComponent("Hi Boye Digital, I'd like my free teardown. Here is my business:");
   var wa = document.getElementById('waBtn');
   if(wa) wa.href = 'https://wa.me/'+WA_NUMBER+'?text='+WA_TEXT;
+  var claim = document.getElementById('claimBtn');
+  if(claim){
+    claim.href = 'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent("Hi Boye Digital, I want to claim the Offer Clarity Build (N70,000). Here is my business:");
+    claim.target = '_blank'; claim.rel = 'noopener';
+  }
 
   /* ---------- nav scrolled ---------- */
   var nav = document.getElementById('nav');
