@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revenue Leak Scorecard: Boye Digital</title>
+<meta name="description" content="A free five-part self-assessment of your sales process. Check your offer, message match, buying path, follow-up and tracking, and leave with one practical action to take next.">
+<meta name="theme-color" content="#0B1524">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1524'/%3E%3Crect x='5' y='6' width='22' height='3.2' fill='%23EC6A1E'/%3E%3Crect x='8.2' y='11' width='15.6' height='3.2' fill='%23EC6A1E'/%3E%3Cpath d='M11 16 L21 16 L17 23 L17 26 L15 26 L15 23 Z' fill='%23EC6A1E'/%3E%3C/svg%3E">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Revenue Leak Scorecard: Boye Digital">
+<meta property="og:description" content="Check five parts of your sales process and identify what may need attention first.">
+<meta property="og:url" content="https://boye-digital-ng.netlify.app/scorecard/">
+<meta property="og:image" content="https://boye-digital-ng.netlify.app/assets/hero-ending.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:none;background:none}
+
+:root{
+  --canvas:#0B1524;--canvas-2:#0E1B2E;--panel:#111F33;--panel-2:#15243B;
+  --accent:#EC6A1E;--accent-hover:#FF8636;--accent-muted:rgba(236,106,30,.22);
+  --line:rgba(236,106,30,.20);--hair:rgba(157,169,188,.16);
+  --text-primary:#F4EEE1;--text-secondary:#9DA9BC;--text-dim:#6C7A90;
+  --good:#7BD69B;--good-soft:rgba(123,214,155,.13);--good-line:rgba(123,214,155,.32);
+  --ink:#0B1524;
+  --font-display:'Fraunces',Georgia,serif;
+  --font-body:'DM Sans',-apple-system,system-ui,sans-serif;
+  --font-mono:'Space Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+body{font-family:var(--font-body);background:var(--canvas);color:var(--text-primary);
+  font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(120% 80% at 80% 0%,rgba(236,106,30,.09),transparent 50%),
+                   radial-gradient(100% 70% at 10% 100%,rgba(41,74,120,.18),transparent 55%);
+  background-attachment:fixed;min-height:100vh}
+
+.container{width:min(92%,720px);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--accent);color:var(--ink);padding:10px 16px;border-radius:8px}
+
+/* header */
+.top{padding:22px 0;border-bottom:1px solid var(--hair);margin-bottom:clamp(28px,6vw,54px)}
+.top .container{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-mark{width:30px;height:30px;border-radius:7px;background:var(--panel);display:grid;place-items:center;border:1px solid var(--line)}
+.brand-mark svg{width:18px;height:18px}
+.brand-name{font-family:var(--font-display);font-weight:700;font-size:16px}
+.top .back{font-size:13px;color:var(--text-secondary)}
+.top .back:hover{color:var(--accent)}
+
+main{padding-bottom:clamp(50px,9vw,90px)}
+.kicker{font-family:var(--font-mono);font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h1{font-family:var(--font-display);font-weight:700;line-height:1.1;letter-spacing:-.015em;font-size:clamp(1.9rem,5.4vw,3rem);text-wrap:balance}
+h2{font-family:var(--font-display);font-weight:700;line-height:1.15;font-size:clamp(1.4rem,3.4vw,2rem);text-wrap:balance}
+h3{font-family:var(--font-display);font-weight:600;font-size:1.1rem}
+.lede{margin-top:16px;color:var(--text-secondary);font-size:clamp(1rem,1.7vw,1.1rem);max-width:60ch}
+
+.bullets{list-style:none;margin-top:26px;display:grid;gap:12px}
+.bullets li{display:flex;gap:11px;align-items:flex-start;color:var(--text-primary);font-size:.98rem}
+.bullets .tick{width:20px;height:20px;min-width:20px;border-radius:50%;background:var(--accent-muted);
+  border:1px solid var(--line);display:grid;place-items:center;margin-top:3px}
+.bullets .tick svg{width:11px;height:11px}
+
+/* form */
+.card{background:var(--panel);border:1px solid var(--hair);border-radius:16px;padding:clamp(20px,4vw,30px)}
+.form-grid{display:grid;gap:14px;margin-top:8px}
+label{display:block;font-size:.86rem;color:var(--text-secondary);margin-bottom:6px}
+input[type=text],input[type=email],select{width:100%;padding:13px 15px;border-radius:10px;background:var(--canvas-2);
+  border:1px solid var(--hair);color:var(--text-primary);font:inherit;transition:border-color .3s var(--ease)}
+input:focus,select:focus{outline:none;border-color:var(--accent)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--text-secondary) 50%),linear-gradient(135deg,var(--text-secondary) 50%,transparent 50%);
+  background-position:calc(100% - 20px) 55%,calc(100% - 15px) 55%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:4px;font-size:.87rem;color:var(--text-secondary)}
+.consent input{margin-top:4px;accent-color:var(--accent);width:16px;height:16px;flex-shrink:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:99px;
+  font-weight:600;font-size:15px;transition:transform .3s var(--ease),background .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease)}
+.btn-primary{background:var(--accent);color:var(--ink);box-shadow:0 10px 30px rgba(236,106,30,.24)}
+.btn-primary:hover{background:var(--accent-hover);transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line);color:var(--text-primary)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn-wide{width:100%}
+.note{font-size:.82rem;color:var(--text-dim);margin-top:14px;line-height:1.6}
+.disclaim{margin-top:18px;padding:13px 15px;border-radius:10px;background:var(--canvas-2);border:1px solid var(--hair);
+  font-size:.83rem;color:var(--text-dim);line-height:1.6}
+
+/* quiz */
+.progress{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+.bar{flex:1;height:5px;border-radius:99px;background:var(--panel);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .45s var(--ease);border-radius:99px}
+.pcount{font-family:var(--font-mono);font-size:11px;color:var(--text-secondary);white-space:nowrap}
+.qcat{font-family:var(--font-mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.qtext{font-family:var(--font-display);font-weight:600;font-size:clamp(1.25rem,3.2vw,1.6rem);line-height:1.3;text-wrap:balance}
+.opts{display:grid;gap:11px;margin-top:26px}
+.opt{display:flex;align-items:center;gap:13px;width:100%;text-align:left;padding:15px 18px;border-radius:12px;
+  background:var(--canvas-2);border:1px solid var(--hair);transition:border-color .25s var(--ease),background .25s var(--ease),transform .25s var(--ease)}
+.opt:hover{border-color:var(--line);transform:translateX(3px)}
+.opt .key{width:26px;height:26px;min-width:26px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;
+  font-family:var(--font-mono);font-size:11px;color:var(--accent)}
+.opt.sel{border-color:var(--accent);background:rgba(236,106,30,.09)}
+.qnav{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.linkbtn{font-size:.88rem;color:var(--text-secondary)}
+.linkbtn:hover{color:var(--accent)}
+
+/* result */
+.score-wrap{display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.dial{position:relative;width:132px;height:132px;flex-shrink:0}
+.dial svg{transform:rotate(-90deg);width:132px;height:132px}
+.dial .track{fill:none;stroke:var(--panel);stroke-width:11}
+.dial .val{fill:none;stroke:var(--accent);stroke-width:11;stroke-linecap:round;
+  transition:stroke-dashoffset 1.1s var(--ease)}
+.dial .num{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--font-display);
+  font-weight:700;font-size:2rem;font-variant-numeric:tabular-nums}
+.band{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;
+  border-radius:99px;background:var(--accent-muted);color:var(--accent);border:1px solid var(--line);display:inline-block}
+
+.cats{margin-top:30px;display:grid;gap:11px}
+.cat{display:grid;grid-template-columns:1fr auto;gap:8px 14px;align-items:center;
+  padding:13px 16px;border-radius:11px;background:var(--panel);border:1px solid var(--hair)}
+.cat.low{border-color:var(--line);background:linear-gradient(90deg,rgba(236,106,30,.10),var(--panel))}
+.cat .nm{font-weight:500;font-size:.95rem}
+.cat .sc{font-family:var(--font-mono);font-size:.85rem;color:var(--text-secondary);font-variant-numeric:tabular-nums}
+.cat .mini{grid-column:1/-1;height:4px;border-radius:99px;background:var(--canvas-2);overflow:hidden}
+.cat .mini i{display:block;height:100%;background:var(--accent);border-radius:99px;opacity:.75}
+.cat .tagl{grid-column:1/-1;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+
+.action{margin-top:28px;padding:20px 22px;border-radius:14px;background:linear-gradient(135deg,var(--panel-2),var(--panel));
+  border:1px solid var(--line)}
+.action .lab{font-family:var(--font-mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.action p{font-size:1.02rem;line-height:1.6}
+
+hr.sep{border:none;border-top:1px solid var(--hair);margin:clamp(34px,6vw,52px) 0}
+
+/* tripwire */
+.kit{background:var(--panel);border:1px solid var(--hair);border-radius:16px;padding:clamp(20px,4vw,30px)}
+.kit .price{font-family:var(--font-display);font-weight:700;font-size:1.7rem;color:var(--accent);margin-top:4px}
+.kit ul{list-style:none;margin-top:18px;display:grid;gap:9px}
+.kit ul li{display:flex;gap:10px;align-items:flex-start;font-size:.94rem;color:var(--text-secondary)}
+.kit ul li b{color:var(--text-primary);font-weight:500}
+.kit .dot{width:6px;height:6px;min-width:6px;border-radius:50%;background:var(--accent);margin-top:9px}
+.fitnote{margin-top:18px;padding:14px 16px;border-radius:10px;background:var(--canvas-2);border:1px solid var(--hair);
+  font-size:.87rem;color:var(--text-secondary);line-height:1.6}
+.prelaunch{margin-top:18px;display:flex;gap:11px;align-items:flex-start;padding:14px 16px;border-radius:10px;
+  background:var(--good-soft);border:1px solid var(--good-line);font-size:.87rem;color:var(--text-secondary);line-height:1.6}
+.prelaunch svg{width:17px;height:17px;flex-shrink:0;margin-top:3px;color:var(--good)}
+.prelaunch b{color:var(--good);font-weight:600}
+
+.faq{margin-top:26px;border-top:1px solid var(--hair)}
+.q{border-bottom:1px solid var(--hair)}
+.q button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 2px;text-align:left;
+  font-family:var(--font-display);font-weight:600;font-size:1rem}
+.q .plus{color:var(--accent);font-size:1.3rem;transition:transform .35s var(--ease);flex-shrink:0}
+.q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.q .ans{max-height:0;overflow:hidden;transition:max-height .45s var(--ease);color:var(--text-secondary);font-size:.93rem}
+.q .ans p{padding:0 2px 16px}
+
+/* core offer */
+.core{background:linear-gradient(135deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:16px;
+  padding:clamp(20px,4vw,32px)}
+.core .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:20px}
+@media (max-width:640px){.core .cols{grid-template-columns:1fr}}
+.core .cols h3{font-size:.98rem;margin-bottom:9px}
+.core .cols ul{list-style:none;display:grid;gap:6px}
+.core .cols li{font-size:.88rem;color:var(--text-secondary);display:flex;gap:8px}
+.core .cols li::before{content:"·";color:var(--accent)}
+
+footer{border-top:1px solid var(--hair);padding:26px 0 40px;color:var(--text-dim);font-size:.82rem}
+footer .container{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:var(--accent)}
+
+.step{display:none}
+.step.on{display:block;animation:fade .5s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+@media (pointer:coarse){.btn,.opt{min-height:46px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="container">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="2.6" fill="#EC6A1E"/><rect x="6" y="7.5" width="12" height="2.6" fill="#EC6A1E"/><path d="M8.3 11.5 L15.7 11.5 L13 16.6 L13 20.6 L11 20.6 L11 16.6 Z" fill="#EC6A1E"/></svg></span>
+      <span class="brand-name">Boye Digital</span>
+    </a>
+    <a class="back" href="/">Back to main site</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="container">
+
+    <!-- ========== STEP 1: OPT-IN ========== -->
+    <section class="step on" id="step-optin">
+      <p class="kicker">Free Boye Digital self-assessment</p>
+      <h1>Getting enquiries, but not enough customers?</h1>
+      <p class="lede">Check five parts of your sales process and identify what may need attention first, from your offer and landing page to follow-up and tracking.</p>
+
+      <ul class="bullets">
+        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>Spot unclear next steps that may make buying harder.</span></li>
+        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>Check whether interested prospects have a follow-up path.</span></li>
+        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>Leave with one practical action to take next.</span></li>
+      </ul>
+
+      <div class="card" style="margin-top:30px">
+        <form id="optinForm" novalidate>
+          <div class="form-grid">
+            <div>
+              <label for="fname">First name</label>
+              <input id="fname" type="text" autocomplete="given-name" placeholder="e.g. Amina" required>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" type="email" autocomplete="email" placeholder="you@yourbusiness.com" required>
+            </div>
+            <label class="consent">
+              <input type="checkbox" id="consent">
+              <span>Also send me Boye Digital tips and offers. I can unsubscribe anytime.</span>
+            </label>
+            <button class="btn btn-primary btn-wide" type="submit">Check My Sales Process</button>
+          </div>
+          <p class="note" id="optinErr" role="status"></p>
+        </form>
+        <p class="note">Your result appears on screen as soon as you finish. Ten quick questions, about two minutes.</p>
+      </div>
+
+      <p class="disclaim">This is a self-assessment of your processes, not a measurement of lost revenue or a sales forecast.</p>
+    </section>
+
+    <!-- ========== STEP 2: ASSESSMENT ========== -->
+    <section class="step" id="step-quiz">
+      <div class="progress">
+        <div class="bar"><i id="bar"></i></div>
+        <span class="pcount" id="pcount">1 of 12</span>
+      </div>
+
+      <div id="qcontext">
+        <p class="qcat">About your business</p>
+        <p class="qtext" id="ctxQ">What kind of business do you run?</p>
+        <div class="opts" id="ctxOpts"></div>
+      </div>
+
+      <div id="qmain" hidden>
+        <p class="qcat" id="qcat">Offer clarity</p>
+        <p class="qtext" id="qtext">Question</p>
+        <div class="opts" id="qopts"></div>
+      </div>
+
+      <div class="qnav">
+        <button class="linkbtn" id="backBtn" type="button">Back</button>
+        <span class="pcount" id="catcount"></span>
+      </div>
+    </section>
+
+    <!-- ========== STEP 3: RESULT ========== -->
+    <section class="step" id="step-result">
+      <p class="kicker">Your result</p>
+      <h1 id="resHead">Your sales process readiness score: 0/100</h1>
+
+      <div class="score-wrap">
+        <div class="dial" aria-hidden="true">
+          <svg viewBox="0 0 132 132">
+            <circle class="track" cx="66" cy="66" r="57"></circle>
+            <circle class="val" id="dialVal" cx="66" cy="66" r="57" stroke-dasharray="358" stroke-dashoffset="358"></circle>
+          </svg>
+          <div class="num" id="dialNum">0</div>
+        </div>
+        <div style="flex:1;min-width:230px">
+          <span class="band" id="bandLabel">Foundations to build</span>
+          <p class="lede" style="margin-top:14px" id="resBody">Based on your answers, this is an area to review.</p>
+        </div>
+      </div>
+
+      <div class="cats" id="cats"></div>
+
+      <div class="action">
+        <p class="lab">Your next action</p>
+        <p id="recText">Recommendation</p>
+      </div>
+
+      <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn btn-primary" id="dlBtn" type="button">Download My Free Checklist</button>
+        <a class="btn btn-ghost" id="sendBtn" href="#" target="_blank" rel="noopener">Send my result to Boye Digital</a>
+      </div>
+      <p class="note">Your checklist downloads as a text file with your scores and recommended actions. Nothing is hidden behind a payment.</p>
+
+      <hr class="sep">
+
+      <!-- TRIPWIRE -->
+      <section class="kit" id="kit">
+        <p class="kicker">Follow-up kit</p>
+        <h2>Stop wondering what to say after an enquiry goes quiet.</h2>
+        <p class="lede">If you are keeping leads in your head or starting every follow-up from scratch, the Enquiry-to-Customer Follow-Up Kit gives you ready-to-edit messages, a seven-day planner and a simple tracker you can use in your business.</p>
+        <p class="price">&#8358;5,000 once</p>
+        <p class="note" style="margin-top:2px">No subscription.</p>
+
+        <ul>
+          <li><span class="dot"></span><span><b>15 editable messages</b> for first response, quote follow-ups, objections, reactivation and closing the loop respectfully.</span></li>
+          <li><span class="dot"></span><span><b>Seven-day follow-up planner</b> showing when to use each message, and when to stop.</span></li>
+          <li><span class="dot"></span><span><b>Lead tracker template</b> with source, need, status, last contact, next action and outcome.</span></li>
+          <li><span class="dot"></span><span><b>Offer-message worksheet</b> covering customer, problem, result, deliverable and next step.</span></li>
+          <li><span class="dot"></span><span><b>Setup guide</b> for personalising the messages and using the tracker.</span></li>
+        </ul>
+
+        <div class="prelaunch">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg>
+          <span><b>Not on sale yet.</b> We are finishing and testing every template before anyone pays for it. Tell us you want it and we will message you the moment it is ready, at the &#8358;5,000 launch price.</span>
+        </div>
+
+        <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+          <a class="btn btn-primary" id="kitBtn" href="#" target="_blank" rel="noopener">Tell me when the kit is ready</a>
+          <button class="linkbtn" id="noThanks" type="button">No thanks, keep my free result</button>
+        </div>
+
+        <p class="fitnote">Best for owners already receiving enquiries who will use the templates themselves. If your main gap is elsewhere, start with your free recommended action above. The kit is not a complete solution to every scorecard category.</p>
+
+        <div class="faq" id="faq">
+          <div class="q"><button aria-expanded="false" type="button"><span>Will this send messages automatically?</span><span class="plus" aria-hidden="true">+</span></button><div class="ans"><p>No. It gives you editable templates and a manual routine.</p></div></div>
+          <div class="q"><button aria-expanded="false" type="button"><span>Is it personalised for my business?</span><span class="plus" aria-hidden="true">+</span></button><div class="ans"><p>You personalise the templates using the worksheet. Bespoke consulting is not included.</p></div></div>
+          <div class="q"><button aria-expanded="false" type="button"><span>Do I need special software?</span><span class="plus" aria-hidden="true">+</span></button><div class="ans"><p>Use the messages in your existing email or WhatsApp workflow, and the tracker in a compatible spreadsheet app.</p></div></div>
+          <div class="q"><button aria-expanded="false" type="button"><span>Will it guarantee customers?</span><span class="plus" aria-hidden="true">+</span></button><div class="ans"><p>No. Results depend on offer fit, lead quality, timing and execution.</p></div></div>
+          <div class="q"><button aria-expanded="false" type="button"><span>Is the &#8358;70,000 service required?</span><span class="plus" aria-hidden="true">+</span></button><div class="ans"><p>No. The kit stands on its own.</p></div></div>
+        </div>
+      </section>
+
+      <hr class="sep">
+
+      <!-- CORE OFFER -->
+      <section class="core">
+        <p class="kicker">Done-with-you</p>
+        <h2>Give interested customers a clear path from first click to purchase.</h2>
+        <p class="lede">We work with you to clarify your offer and build the frontend pages, email follow-up and supporting assets needed to put it in front of customers.</p>
+        <p class="price" style="font-family:var(--font-display);font-weight:700;font-size:1.6rem;color:var(--accent);margin-top:14px">&#8358;70,000 once</p>
+        <p class="note" style="margin-top:2px">Done-with-you. Not required to use your free result or the kit.</p>
+
+        <div class="cols">
+          <div>
+            <h3>Offer Clarity</h3>
+            <ul>
+              <li>Customer Avatar Document</li>
+              <li>Competitive Gap Analysis</li>
+              <li>Grand Slam Offer Build</li>
+              <li>Value Proposition Statement</li>
+              <li>Offer One-Pager</li>
+              <li>14-Day Implementation Support</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Funnel Build Sprint</h3>
+            <ul>
+              <li>Lead magnet and opt-in page</li>
+              <li>Bridge and thank-you page</li>
+              <li>Sales page and checkout</li>
+              <li>Meta Pixel installation</li>
+              <li>Email platform configuration</li>
+              <li>7-day sequence, 30-day calendar</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="https://www.boyedigital.com.ng/service-booking" target="_blank" rel="noopener">Book a 20-Minute Fit Call</a>
+          <a class="btn btn-ghost" href="/#offer">See the full offer</a>
+        </div>
+      </section>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <span>Boye Digital &middot; Port Harcourt, Nigeria</span>
+    <span><a href="https://wa.me/2347038525302" target="_blank" rel="noopener">WhatsApp</a> &middot; <a href="mailto:boyeintegrated@gmail.com">Email</a> &middot; <a href="/">Main site</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var WA='2347038525302';
+
+  /* ---------- data ---------- */
+  var CATS=[
+    {id:'offer',name:'Offer clarity',
+     qs:['Does your main message name a specific customer and problem?',
+         'Does it clearly explain what the customer gets and how to take the next step?'],
+     rec:'Rewrite the offer in one sentence naming the customer, problem, deliverable and next step.'},
+    {id:'match',name:'Message match',
+     qs:['Does the page or conversation match the promise of the ad or post?',
+         'Does it address the main questions raised by that promise?'],
+     rec:'Compare one promotional post with its destination and align their main promise.'},
+    {id:'path',name:'Buying path',
+     qs:['Is there one clear primary action for an interested prospect?',
+         'Have you tested the enquiry, booking or payment path on a phone?'],
+     rec:'Walk through the journey on a phone and fix the first confusing or broken step.'},
+    {id:'follow',name:'Follow-up',
+     qs:['Do you record new enquiries and assign a next action?',
+         'Do you have a permission-aware follow-up routine for people who are not ready to buy?'],
+     rec:'Record every active enquiry and give it a specific next action and date.'},
+    {id:'track',name:'Tracking',
+     qs:['Do you record where enquiries come from?',
+         'Do you track enquiries through to purchases or bookings?'],
+     rec:'Record source, enquiry date and outcome for the next batch of leads.'}
+  ];
+  var ANSWERS=[
+    {k:'Y',label:'Yes',score:10},
+    {k:'P',label:'Partly',score:5},
+    {k:'N',label:'No',score:0},
+    {k:'?',label:'Not sure',score:0,unknown:true}
+  ];
+  var CTX=[
+    {key:'btype',q:'What kind of business do you run?',cat:'About your business',
+     opts:['Service business','Product or e-commerce','Coaching or training','Agency or freelance','Something else']},
+    {key:'channel',q:'Where do most of your enquiries come from?',cat:'About your business',
+     opts:['Instagram or Facebook','WhatsApp','Referrals','Website or Google','Somewhere else']}
+  ];
+
+  /* ---------- state ---------- */
+  var lead={first:'',email:'',consent:false,btype:'',channel:''};
+  var answers=[];        // 10 entries {cat, qi, k, score, unknown}
+  var ctxAnswers={};
+  var idx=0;             // 0..11 (0-1 context, 2-11 questions)
+  var TOTAL=12;
+
+  var $=function(s){return document.querySelector(s)};
+  var steps={optin:$('#step-optin'),quiz:$('#step-quiz'),result:$('#step-result')};
+  function show(name){
+    Object.keys(steps).forEach(function(k){steps[k].classList.toggle('on',k===name)});
+    window.scrollTo({top:0,behavior:'instant'});
+    if(name!=='optin'){ try{$('#main').focus()}catch(e){} }
+  }
+
+  /* ---------- opt-in ---------- */
+  $('#optinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=$('#fname').value.trim(), em=$('#email').value.trim();
+    var err=$('#optinErr');
+    if(!f){err.textContent='Please add your first name so we can address your result.';$('#fname').focus();return}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){err.textContent='Please check your email address.';$('#email').focus();return}
+    err.textContent='';
+    lead.first=f; lead.email=em; lead.consent=$('#consent').checked;
+    try{localStorage.setItem('bd_lead',JSON.stringify(lead))}catch(e){}
+    idx=0; renderStep(); show('quiz');
+  });
+
+  /* ---------- quiz render ---------- */
+  function renderStep(){
+    var pc=$('#pcount'), bar=$('#bar');
+    pc.textContent=(idx+1)+' of '+TOTAL;
+    bar.style.width=((idx)/TOTAL*100)+'%';
+    $('#backBtn').style.visibility = idx===0 ? 'hidden':'visible';
+
+    if(idx<2){
+      $('#qcontext').hidden=false; $('#qmain').hidden=true;
+      var c=CTX[idx];
+      $('#ctxQ').textContent=c.q;
+      var wrap=$('#ctxOpts'); wrap.innerHTML='';
+      c.opts.forEach(function(o,i){
+        var b=document.createElement('button');
+        b.type='button'; b.className='opt'+(ctxAnswers[c.key]===o?' sel':'');
+        b.innerHTML='<span class="key">'+(i+1)+'</span><span>'+o+'</span>';
+        b.addEventListener('click',function(){ ctxAnswers[c.key]=o; lead[c.key]=o; next(); });
+        wrap.appendChild(b);
+      });
+      $('#catcount').textContent='';
+    } else {
+      $('#qcontext').hidden=true; $('#qmain').hidden=false;
+      var n=idx-2, ci=Math.floor(n/2), qi=n%2, cat=CATS[ci];
+      $('#qcat').textContent=cat.name;
+      $('#qtext').textContent=cat.qs[qi];
+      $('#catcount').textContent='Section '+(ci+1)+' of 5';
+      var w=$('#qopts'); w.innerHTML='';
+      ANSWERS.forEach(function(a){
+        var cur=answers[n];
+        var b=document.createElement('button');
+        b.type='button'; b.className='opt'+(cur&&cur.k===a.k?' sel':'');
+        b.innerHTML='<span class="key">'+a.k+'</span><span>'+a.label+'</span>';
+        b.addEventListener('click',function(){
+          answers[n]={cat:cat.id,qi:qi,k:a.k,score:a.score,unknown:!!a.unknown};
+          next();
+        });
+        w.appendChild(b);
+      });
+    }
+  }
+  function next(){
+    if(idx>=TOTAL-1){ finish(); return; }
+    idx++; renderStep();
+  }
+  $('#backBtn').addEventListener('click',function(){ if(idx>0){idx--;renderStep()} });
+
+  /* ---------- scoring ---------- */
+  function compute(){
+    var per={}, unknowns={};
+    CATS.forEach(function(c){per[c.id]=0;unknowns[c.id]=0});
+    answers.forEach(function(a){ if(!a) return; per[a.cat]+=a.score; if(a.unknown) unknowns[a.cat]++; });
+    var total=0; CATS.forEach(function(c){total+=per[c.id]});
+    var min=Math.min.apply(null,CATS.map(function(c){return per[c.id]}));
+    var lows=CATS.filter(function(c){return per[c.id]===min});
+    return {per:per,unknowns:unknowns,total:total,lows:lows,min:min};
+  }
+  function bandOf(t){
+    if(t<40) return 'Foundations to build';
+    if(t<70) return 'Several gaps to review';
+    if(t<85) return 'Targeted improvements to test';
+    return 'Processes reported in place, validate with actual results';
+  }
+
+  var LAST=null;
+  function finish(){
+    var r=compute(); LAST=r;
+    $('#bar').style.width='100%';
+    $('#resHead').textContent='Your sales process readiness score: '+r.total+'/100';
+    $('#dialNum').textContent=r.total;
+    var circ=2*Math.PI*57;
+    var dv=$('#dialVal');
+    dv.setAttribute('stroke-dasharray',circ.toFixed(1));
+    dv.setAttribute('stroke-dashoffset',circ.toFixed(1));
+    setTimeout(function(){ dv.setAttribute('stroke-dashoffset',(circ*(1-r.total/100)).toFixed(1)); },120);
+    $('#bandLabel').textContent=bandOf(r.total);
+
+    var names=r.lows.map(function(c){return c.name});
+    var body, rec;
+    var allTied=r.lows.length===CATS.length;
+    if(r.min===20){
+      // nothing is weak: do not invent a priority
+      r.lows=[];
+      body='You reported every area as in place. Nothing here stands out as a gap, so the useful next step is checking these processes against real numbers rather than adding more process.';
+      rec='Pick your last ten enquiries and follow each one through to its outcome. If any dropped off, that is your real gap, whatever this self-assessment says.';
+    } else if(allTied){
+      body='Every area scored the same, so no single weak point stands out. Start with the one most relevant to the difficulty you are feeling right now.';
+      rec=CATS.map(function(c){return c.name+': '+c.rec}).join('  ');
+    } else if(r.lows.length===1){
+      body='Based on your answers, '+names[0].toLowerCase()+' is an area to review. This may be creating friction, but your actual customer data is needed to confirm the impact.';
+      rec=r.lows[0].rec;
+    } else {
+      body='Based on your answers, these areas scored equally lowest: '+names.join(', ')+'. Start with the one most relevant to your current difficulty.';
+      rec=r.lows.map(function(c){return c.name+': '+c.rec}).join('  ');
+    }
+    $('#resBody').textContent=body;
+    $('#recText').textContent=rec;
+
+    var wrap=$('#cats'); wrap.innerHTML='';
+    var markLows = r.lows.length>0 && r.lows.length<CATS.length; // highlighting everything highlights nothing
+    CATS.forEach(function(c){
+      var v=r.per[c.id], isLow=markLows && r.lows.indexOf(c)>-1;
+      var d=document.createElement('div');
+      d.className='cat'+(isLow?' low':'');
+      var unk=r.unknowns[c.id]?'<span class="tagl">Includes '+r.unknowns[c.id]+' not sure, worth checking</span>':'';
+      d.innerHTML='<span class="nm">'+c.name+'</span><span class="sc">'+v+' / 20</span>'+
+                  '<span class="mini"><i style="width:'+(v/20*100)+'%"></i></span>'+
+                  (isLow?'<span class="tagl">Priority to review</span>':'')+unk;
+      wrap.appendChild(d);
+    });
+
+    var msg='Hi Boye Digital, here is my scorecard result.%0A%0AName: '+encodeURIComponent(lead.first)+
+            '%0AEmail: '+encodeURIComponent(lead.email)+
+            '%0ABusiness: '+encodeURIComponent(lead.btype||'not given')+
+            '%0AMain channel: '+encodeURIComponent(lead.channel||'not given')+
+            '%0AScore: '+r.total+'/100 ('+encodeURIComponent(bandOf(r.total))+')'+
+            '%0APriority: '+encodeURIComponent(names.join(', '))+
+            '%0A%0AI would like help with this.';
+    $('#sendBtn').href='https://wa.me/'+WA+'?text='+msg;
+
+    $('#kitBtn').href='https://wa.me/'+WA+'?text='+encodeURIComponent(
+      "Hi Boye Digital, please tell me when the Enquiry-to-Customer Follow-Up Kit (N5,000) is ready. My name is "+(lead.first||'')+".");
+
+    try{localStorage.setItem('bd_result',JSON.stringify({total:r.total,per:r.per}))}catch(e){}
+    show('result');
+  }
+
+  /* ---------- checklist download ---------- */
+  $('#dlBtn').addEventListener('click',function(){
+    if(!LAST) return;
+    var r=LAST, L=[];
+    L.push('BOYE DIGITAL: SALES PROCESS READINESS CHECKLIST');
+    L.push('================================================');
+    L.push('');
+    L.push('Prepared for: '+lead.first);
+    L.push('Date: '+new Date().toISOString().slice(0,10));
+    L.push('Score: '+r.total+'/100  ('+bandOf(r.total)+')');
+    L.push('');
+    L.push('This is a self-assessment of your processes, not a measurement of');
+    L.push('lost revenue or a sales forecast.');
+    L.push('');
+    L.push('YOUR SCORES BY AREA');
+    L.push('-------------------');
+    CATS.forEach(function(c){
+      var flag=r.lows.indexOf(c)>-1?'   <-- start here':'';
+      L.push(pad(c.name,18)+r.per[c.id]+' / 20'+flag);
+    });
+    L.push('');
+    L.push('YOUR NEXT ACTION');
+    L.push('----------------');
+    if(r.lows.length){ r.lows.forEach(function(c){ L.push('- '+c.name+': '+c.rec); }); }
+    else { L.push('- '+$('#recText').textContent); }
+    L.push('');
+    L.push('THE FULL CHECKLIST');
+    L.push('------------------');
+    CATS.forEach(function(c){
+      L.push('');
+      L.push('['+c.name.toUpperCase()+']  ('+r.per[c.id]+'/20)');
+      c.qs.forEach(function(q){ L.push('  [ ] '+q); });
+      L.push('  -> '+c.rec);
+    });
+    L.push('');
+    L.push('WHEN YOU WANT HELP');
+    L.push('------------------');
+    L.push('Offer Clarity + Funnel Build Sprint, N70,000 once, done-with-you.');
+    L.push('Book a 20-minute fit call: https://www.boyedigital.com.ng/service-booking');
+    L.push('WhatsApp: https://wa.me/'+WA);
+    L.push('');
+    L.push('Boye Digital, Port Harcourt, Nigeria');
+
+    var blob=new Blob([L.join('\r\n')],{type:'text/plain;charset=utf-8'});
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download='boye-digital-sales-process-checklist.txt';
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1200);
+  });
+  function pad(s,n){ while(s.length<n) s+=' '; return s }
+
+  /* ---------- misc ---------- */
+  $('#noThanks').addEventListener('click',function(){
+    $('#kit').style.opacity='.55';
+    this.textContent='Kept your free result. Scroll up for your action.';
+    this.disabled=true;
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  document.querySelectorAll('#faq .q button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var open=b.getAttribute('aria-expanded')==='true';
+      var ans=b.parentNode.querySelector('.ans');
+      b.setAttribute('aria-expanded',open?'false':'true');
+      ans.style.maxHeight=open?'0':(ans.scrollHeight+20)+'px';
+    });
+  });
+
+  renderStep();
+})();
+</script>
+</body>
+</html>
