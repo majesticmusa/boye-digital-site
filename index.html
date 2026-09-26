@@ -6,7 +6,7 @@
 <title>Boye Digital: We Build Systems That Sell</title>
 <meta name="description" content="Boye Digital builds the complete marketing system that turns scattered effort into steady sales. Start with a free teardown of your marketing, no cost, no obligation. Built for Nigerian businesses.">
 <meta name="theme-color" content="#0B1524">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1524'/%3E%3Crect x='5' y='6' width='22' height='3.2' fill='%23EC6A1E'/%3E%3Crect x='8.2' y='11' width='15.6' height='3.2' fill='%23EC6A1E'/%3E%3Cpath d='M11 16 L21 16 L17 23 L17 26 L15 26 L15 23 Z' fill='%23EC6A1E'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1524'/%3E%3Crect x='5' y='6' width='22' height='3.2' fill='%23C9A227'/%3E%3Crect x='8.2' y='11' width='15.6' height='3.2' fill='%23C9A227'/%3E%3Cpath d='M11 16 L21 16 L17 23 L17 26 L15 26 L15 23 Z' fill='%23C9A227'/%3E%3C/svg%3E">
 
 <!-- DEPLOY STEP: patch og:url and og:image with the live absolute URL before zipping -->
 <meta property="og:type" content="website">
@@ -33,10 +33,10 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none}
   --canvas-2:#0E1B2E;
   --panel:#111F33;
   --panel-2:#15243B;
-  --accent:#EC6A1E;
-  --accent-hover:#FF8636;
-  --accent-muted:rgba(236,106,30,0.22);
-  --line:rgba(236,106,30,0.20);
+  --accent:#C9A227;
+  --accent-hover:#E2C255;
+  --accent-muted:rgba(201,162,39,0.22);
+  --line:rgba(201,162,39,0.20);
   --gold:#C9A227;
   --hair:rgba(157,169,188,0.16);
   --text-primary:#F4EEE1;
@@ -65,15 +65,15 @@ body{
 
 /* ─────────── fixed environment layer ─────────── */
 .env{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:
-  radial-gradient(120% 90% at 78% 12%,rgba(236,106,30,0.10),transparent 46%),
+  radial-gradient(120% 90% at 78% 12%,rgba(201,162,39,0.10),transparent 46%),
   radial-gradient(100% 80% at 12% 92%,rgba(41,74,120,0.20),transparent 50%),
   var(--canvas);}
 .env::before{content:"";position:absolute;inset:-20%;background:
-  radial-gradient(2px 2px at 20% 30%,rgba(236,106,30,.5),transparent),
-  radial-gradient(1.5px 1.5px at 70% 60%,rgba(236,106,30,.4),transparent),
-  radial-gradient(1.5px 1.5px at 40% 80%,rgba(236,106,30,.35),transparent),
-  radial-gradient(2px 2px at 88% 24%,rgba(236,106,30,.4),transparent),
-  radial-gradient(1.5px 1.5px at 55% 15%,rgba(236,106,30,.3),transparent);
+  radial-gradient(2px 2px at 20% 30%,rgba(201,162,39,.5),transparent),
+  radial-gradient(1.5px 1.5px at 70% 60%,rgba(201,162,39,.4),transparent),
+  radial-gradient(1.5px 1.5px at 40% 80%,rgba(201,162,39,.35),transparent),
+  radial-gradient(2px 2px at 88% 24%,rgba(201,162,39,.4),transparent),
+  radial-gradient(1.5px 1.5px at 55% 15%,rgba(201,162,39,.3),transparent);
   background-size:cover;opacity:.5;animation:drift 90s linear infinite}
 @keyframes drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-3%,-4%,0)}}
 
@@ -98,7 +98,7 @@ body{
 .nav-links a:hover{color:var(--text-primary)}
 .nav-cta{padding:10px 18px;border-radius:99px;background:var(--accent);color:var(--ink);font-weight:600;font-size:14px;
   transition:background .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease);box-shadow:0 0 0 0 var(--accent-muted)}
-.nav-cta:hover{background:var(--accent-hover);transform:translateY(-1px);box-shadow:0 8px 30px rgba(236,106,30,.28)}
+.nav-cta:hover{background:var(--accent-hover);transform:translateY(-1px);box-shadow:0 8px 30px rgba(201,162,39,.28)}
 @media (max-width:820px){.nav-links a:not(.nav-cta){display:none}}
 
 /* ─────────── hero (pinned scrub) ─────────── */
@@ -141,8 +141,8 @@ body{
   opacity:calc(var(--kb,0));transform:translateY(calc((1 - var(--kb,0))*14px))}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:99px;font-weight:600;font-size:15px;
   transition:transform .3s var(--ease),background .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease);pointer-events:auto}
-.btn-primary{background:var(--accent);color:var(--ink);box-shadow:0 10px 34px rgba(236,106,30,.26)}
-.btn-primary:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 14px 44px rgba(236,106,30,.36)}
+.btn-primary{background:var(--accent);color:var(--ink);box-shadow:0 10px 34px rgba(201,162,39,.26)}
+.btn-primary:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 14px 44px rgba(201,162,39,.36)}
 .btn-ghost{border:1px solid var(--line);color:var(--text-primary)}
 .btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
 .band .btn{text-shadow:none}
@@ -170,7 +170,7 @@ main{position:relative;z-index:1;background:var(--canvas);
 .h2{font-family:var(--font-display);font-weight:700;line-height:1.1;letter-spacing:-.01em;font-size:clamp(1.9rem,4.2vw,3.1rem);max-width:20ch}
 .lede{margin-top:20px;max-width:60ch;color:var(--text-secondary);font-size:clamp(1rem,1.4vw,1.14rem)}
 .highlight{margin:34px 0;padding:20px 24px;border-left:3px solid var(--accent);border-radius:10px;
-  background:linear-gradient(90deg,rgba(236,106,30,.08),rgba(236,106,30,.01));color:var(--text-primary);max-width:64ch;font-size:1.05rem}
+  background:linear-gradient(90deg,rgba(201,162,39,.08),rgba(201,162,39,.01));color:var(--text-primary);max-width:64ch;font-size:1.05rem}
 
 /* reveal-on-scroll */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out)}
@@ -202,7 +202,7 @@ main{position:relative;z-index:1;background:var(--canvas);
 .method-wrap{position:relative;margin-top:52px}
 .lattice{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none;overflow:visible}
 .lattice path{fill:none;stroke:var(--accent-muted);stroke-width:1.4}
-.lattice .draw{stroke:var(--accent);stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 6px rgba(236,106,30,.5))}
+.lattice .draw{stroke:var(--accent);stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 6px rgba(201,162,39,.5))}
 .steps{position:relative;z-index:1;display:grid;gap:14px}
 .step{display:flex;gap:18px;align-items:flex-start;padding:18px 20px;border-radius:14px;
   background:linear-gradient(90deg,rgba(17,31,51,.7),rgba(17,31,51,.25));border:1px solid var(--hair);
@@ -211,7 +211,7 @@ main{position:relative;z-index:1;background:var(--canvas);
 .step .node{width:44px;height:44px;min-width:44px;border-radius:50%;display:grid;place-items:center;
   font-family:var(--font-mono);font-weight:700;font-size:15px;color:var(--accent);
   background:var(--canvas-2);border:1px solid var(--line);position:relative;transition:box-shadow .5s var(--ease),color .5s var(--ease),background .5s var(--ease)}
-.step.lit .node{color:var(--ink);background:var(--accent);box-shadow:0 0 0 6px var(--accent-muted),0 0 26px rgba(236,106,30,.5)}
+.step.lit .node{color:var(--ink);background:var(--accent);box-shadow:0 0 0 6px var(--accent-muted),0 0 26px rgba(201,162,39,.5)}
 .step h3{font-family:var(--font-display);font-weight:600;font-size:1.12rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .step p{color:var(--text-secondary);font-size:.96rem;margin-top:3px}
 .tag{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:99px;
@@ -219,13 +219,13 @@ main{position:relative;z-index:1;background:var(--canvas);
 .tag.free{background:rgba(90,200,120,.14);color:#7BD69B;border-color:rgba(90,200,120,.34)}
 .step .ng{margin-top:10px;padding-left:12px;border-left:2px solid var(--accent-muted);color:var(--text-dim);font-size:.88rem;line-height:1.6}
 .step .ng b{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:2px;font-weight:400}
-.step.zero{background:linear-gradient(90deg,rgba(236,106,30,.13),rgba(236,106,30,.03));border-color:var(--line)}
+.step.zero{background:linear-gradient(90deg,rgba(201,162,39,.13),rgba(201,162,39,.03));border-color:var(--line)}
 
 /* teardown feature */
 .teardown-box{background:linear-gradient(135deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:20px;
   padding:clamp(28px,5vw,52px);position:relative;overflow:hidden}
 .teardown-box::after{content:"";position:absolute;left:-70px;bottom:-70px;width:300px;height:300px;border-radius:50%;
-  background:radial-gradient(circle,rgba(236,106,30,.16),transparent 65%);pointer-events:none}
+  background:radial-gradient(circle,rgba(201,162,39,.16),transparent 65%);pointer-events:none}
 .td-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start;position:relative}
 @media (max-width:860px){.td-grid{grid-template-columns:1fr;gap:26px}}
 .td-list{list-style:none;display:grid;gap:12px}
@@ -239,7 +239,7 @@ main{position:relative;z-index:1;background:var(--canvas);
 .offer-wrap{background:linear-gradient(135deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:20px;
   padding:clamp(24px,4vw,44px);position:relative;overflow:hidden}
 .offer-wrap::after{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;
-  background:radial-gradient(circle,rgba(236,106,30,.15),transparent 65%);pointer-events:none}
+  background:radial-gradient(circle,rgba(201,162,39,.15),transparent 65%);pointer-events:none}
 .offer-top{display:flex;justify-content:space-between;align-items:flex-start;gap:28px;flex-wrap:wrap;position:relative}
 .offer-top .tx{max-width:56ch}
 .price-tag{background:var(--canvas-2);border:1px solid var(--line);border-radius:16px;padding:18px 24px;text-align:center;flex-shrink:0}
@@ -253,7 +253,7 @@ main{position:relative;z-index:1;background:var(--canvas);
 .sys{background:var(--canvas-2);border:1px solid var(--hair);border-radius:14px;padding:22px;
   transition:transform .4s var(--ease),border-color .4s var(--ease)}
 .sys:hover{transform:translateY(-4px);border-color:var(--line)}
-.sys.bonus{border-color:var(--line);background:linear-gradient(180deg,rgba(236,106,30,.08),var(--canvas-2))}
+.sys.bonus{border-color:var(--line);background:linear-gradient(180deg,rgba(201,162,39,.08),var(--canvas-2))}
 .sys-kick{font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:9px}
 .sys h3{font-family:var(--font-display);font-weight:600;font-size:1.12rem;line-height:1.25}
 .sys .count{display:inline-block;font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;
@@ -298,7 +298,7 @@ main{position:relative;z-index:1;background:var(--canvas);
 .commit{background:linear-gradient(135deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:20px;
   padding:clamp(28px,5vw,52px);position:relative;overflow:hidden}
 .commit::after{content:"";position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;
-  background:radial-gradient(circle,rgba(236,106,30,.16),transparent 65%)}
+  background:radial-gradient(circle,rgba(201,162,39,.16),transparent 65%)}
 .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
 @media (max-width:640px){.trust{grid-template-columns:1fr}}
 .trust .t{text-align:center;padding:22px;border-radius:14px;background:rgba(11,21,36,.55);border:1px solid var(--hair)}
@@ -314,7 +314,7 @@ main{position:relative;z-index:1;background:var(--canvas);
 
 /* bizlaunch */
 .biz{display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;
-  background:linear-gradient(90deg,rgba(236,106,30,.10),rgba(236,106,30,.02));border:1px solid var(--line);border-radius:20px;padding:clamp(26px,4vw,44px)}
+  background:linear-gradient(90deg,rgba(201,162,39,.10),rgba(201,162,39,.02));border:1px solid var(--line);border-radius:20px;padding:clamp(26px,4vw,44px)}
 .biz .tx{max-width:52ch}
 
 /* faq */
@@ -328,7 +328,7 @@ main{position:relative;z-index:1;background:var(--canvas);
 .q .ans p{padding:0 4px 22px;max-width:70ch}
 
 /* final cta */
-.cta{text-align:center;background:radial-gradient(120% 120% at 50% 0%,rgba(236,106,30,.12),transparent 60%)}
+.cta{text-align:center;background:radial-gradient(120% 120% at 50% 0%,rgba(201,162,39,.12),transparent 60%)}
 .cta .h2{margin-inline:auto}
 .cta .lede{margin-inline:auto}
 .cta .row{margin-top:36px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
@@ -402,7 +402,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
 <nav class="nav" id="nav">
   <a class="brand" href="#top" aria-label="Boye Digital home">
     <span class="brand-mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="2.6" fill="#EC6A1E"/><rect x="6" y="7.5" width="12" height="2.6" fill="#EC6A1E"/><path d="M8.3 11.5 L15.7 11.5 L13 16.6 L13 20.6 L11 20.6 L11 16.6 Z" fill="#EC6A1E"/></svg>
+      <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="2.6" fill="#C9A227"/><rect x="6" y="7.5" width="12" height="2.6" fill="#C9A227"/><path d="M8.3 11.5 L15.7 11.5 L13 16.6 L13 20.6 L11 20.6 L11 16.6 Z" fill="#C9A227"/></svg>
     </span>
     <span class="brand-name">Boye Digital</span>
   </a>
@@ -497,11 +497,11 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
             <div>
               <p class="kicker">What you get, at no cost</p>
               <ul class="td-list">
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>A review of your website, social pages, ads, and enquiry flow, seen the way a real customer sees them</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>What is genuinely working in your marketing, named honestly</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>The three gaps costing you the most sales, mapped to this framework</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>The first three changes we would make, and the effect we expect on your cost per lead</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>Delivered as a short written teardown. No obligation to continue</span></li>
+                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#C9A227" stroke-width="2"/></svg></span><span>A review of your website, social pages, ads, and enquiry flow, seen the way a real customer sees them</span></li>
+                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#C9A227" stroke-width="2"/></svg></span><span>What is genuinely working in your marketing, named honestly</span></li>
+                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#C9A227" stroke-width="2"/></svg></span><span>The three gaps costing you the most sales, mapped to this framework</span></li>
+                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#C9A227" stroke-width="2"/></svg></span><span>The first three changes we would make, and the effect we expect on your cost per lead</span></li>
+                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#C9A227" stroke-width="2"/></svg></span><span>Delivered as a short written teardown. No obligation to continue</span></li>
               </ul>
               <p class="td-note">Most agencies in Nigeria lead with a proposal and a deposit request. We lead with proof. If the free teardown is sharp and specific, you already know the paid work will be.</p>
             </div>
@@ -766,7 +766,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
       <div class="foot-grid">
         <div>
           <a class="brand" href="#top">
-            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="2.6" fill="#EC6A1E"/><rect x="6" y="7.5" width="12" height="2.6" fill="#EC6A1E"/><path d="M8.3 11.5 L15.7 11.5 L13 16.6 L13 20.6 L11 20.6 L11 16.6 Z" fill="#EC6A1E"/></svg></span>
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="2.6" fill="#C9A227"/><rect x="6" y="7.5" width="12" height="2.6" fill="#C9A227"/><path d="M8.3 11.5 L15.7 11.5 L13 16.6 L13 20.6 L11 20.6 L11 16.6 Z" fill="#C9A227"/></svg></span>
             <span class="brand-name">Boye Digital</span>
           </a>
           <p class="foot-tag">From click to client. We build your sales machine.</p>

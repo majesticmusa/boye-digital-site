@@ -6,7 +6,7 @@
 <title>Revenue Leak Scorecard: Boye Digital</title>
 <meta name="description" content="A free five-part self-assessment of your sales process. Check your offer, message match, buying path, follow-up and tracking, and leave with one practical action to take next.">
 <meta name="theme-color" content="#0B1524">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1524'/%3E%3Crect x='5' y='6' width='22' height='3.2' fill='%23EC6A1E'/%3E%3Crect x='8.2' y='11' width='15.6' height='3.2' fill='%23EC6A1E'/%3E%3Cpath d='M11 16 L21 16 L17 23 L17 26 L15 26 L15 23 Z' fill='%23EC6A1E'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1524'/%3E%3Crect x='5' y='6' width='22' height='3.2' fill='%23C9A227'/%3E%3Crect x='8.2' y='11' width='15.6' height='3.2' fill='%23C9A227'/%3E%3Cpath d='M11 16 L21 16 L17 23 L17 26 L15 26 L15 23 Z' fill='%23C9A227'/%3E%3C/svg%3E">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Revenue Leak Scorecard: Boye Digital">
@@ -26,8 +26,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none}
 
 :root{
   --canvas:#0B1524;--canvas-2:#0E1B2E;--panel:#111F33;--panel-2:#15243B;
-  --accent:#EC6A1E;--accent-hover:#FF8636;--accent-muted:rgba(236,106,30,.22);
-  --line:rgba(236,106,30,.20);--hair:rgba(157,169,188,.16);
+  --accent:#C9A227;--accent-hover:#E2C255;--accent-muted:rgba(201,162,39,.22);
+  --line:rgba(201,162,39,.20);--hair:rgba(157,169,188,.16);
   --text-primary:#F4EEE1;--text-secondary:#9DA9BC;--text-dim:#6C7A90;
   --good:#7BD69B;--good-soft:rgba(123,214,155,.13);--good-line:rgba(123,214,155,.32);
   --ink:#0B1524;
@@ -38,7 +38,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:none;background:none}
 }
 body{font-family:var(--font-body);background:var(--canvas);color:var(--text-primary);
   font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;
-  background-image:radial-gradient(120% 80% at 80% 0%,rgba(236,106,30,.09),transparent 50%),
+  background-image:radial-gradient(120% 80% at 80% 0%,rgba(201,162,39,.09),transparent 50%),
                    radial-gradient(100% 70% at 10% 100%,rgba(41,74,120,.18),transparent 55%);
   background-attachment:fixed;min-height:100vh}
 
@@ -81,7 +81,7 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,va
 .consent input{margin-top:4px;accent-color:var(--accent);width:16px;height:16px;flex-shrink:0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:99px;
   font-weight:600;font-size:15px;transition:transform .3s var(--ease),background .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease)}
-.btn-primary{background:var(--accent);color:var(--ink);box-shadow:0 10px 30px rgba(236,106,30,.24)}
+.btn-primary{background:var(--accent);color:var(--ink);box-shadow:0 10px 30px rgba(201,162,39,.24)}
 .btn-primary:hover{background:var(--accent-hover);transform:translateY(-2px)}
 .btn-ghost{border:1px solid var(--line);color:var(--text-primary)}
 .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
@@ -103,7 +103,7 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,va
 .opt:hover{border-color:var(--line);transform:translateX(3px)}
 .opt .key{width:26px;height:26px;min-width:26px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;
   font-family:var(--font-mono);font-size:11px;color:var(--accent)}
-.opt.sel{border-color:var(--accent);background:rgba(236,106,30,.09)}
+.opt.sel{border-color:var(--accent);background:rgba(201,162,39,.09)}
 .qnav{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .linkbtn{font-size:.88rem;color:var(--text-secondary)}
 .linkbtn:hover{color:var(--accent)}
@@ -123,7 +123,7 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,va
 .cats{margin-top:30px;display:grid;gap:11px}
 .cat{display:grid;grid-template-columns:1fr auto;gap:8px 14px;align-items:center;
   padding:13px 16px;border-radius:11px;background:var(--panel);border:1px solid var(--hair)}
-.cat.low{border-color:var(--line);background:linear-gradient(90deg,rgba(236,106,30,.10),var(--panel))}
+.cat.low{border-color:var(--line);background:linear-gradient(90deg,rgba(201,162,39,.10),var(--panel))}
 .cat .nm{font-weight:500;font-size:.95rem}
 .cat .sc{font-family:var(--font-mono);font-size:.85rem;color:var(--text-secondary);font-variant-numeric:tabular-nums}
 .cat .mini{grid-column:1/-1;height:4px;border-radius:99px;background:var(--canvas-2);overflow:hidden}
@@ -190,7 +190,7 @@ footer a{color:var(--accent)}
 <header class="top">
   <div class="container">
     <a class="brand" href="/">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="2.6" fill="#EC6A1E"/><rect x="6" y="7.5" width="12" height="2.6" fill="#EC6A1E"/><path d="M8.3 11.5 L15.7 11.5 L13 16.6 L13 20.6 L11 20.6 L11 16.6 Z" fill="#EC6A1E"/></svg></span>
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="2.6" fill="#C9A227"/><rect x="6" y="7.5" width="12" height="2.6" fill="#C9A227"/><path d="M8.3 11.5 L15.7 11.5 L13 16.6 L13 20.6 L11 20.6 L11 16.6 Z" fill="#C9A227"/></svg></span>
       <span class="brand-name">Boye Digital</span>
     </a>
     <a class="back" href="/">Back to main site</a>
@@ -207,9 +207,9 @@ footer a{color:var(--accent)}
       <p class="lede">Check five parts of your sales process and identify what may need attention first, from your offer and landing page to follow-up and tracking.</p>
 
       <ul class="bullets">
-        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>Spot unclear next steps that may make buying harder.</span></li>
-        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>Check whether interested prospects have a follow-up path.</span></li>
-        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#EC6A1E" stroke-width="2"/></svg></span><span>Leave with one practical action to take next.</span></li>
+        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#C9A227" stroke-width="2"/></svg></span><span>Spot unclear next steps that may make buying harder.</span></li>
+        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#C9A227" stroke-width="2"/></svg></span><span>Check whether interested prospects have a follow-up path.</span></li>
+        <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M1.5 6.2 L4.5 9 L10.5 2.6" fill="none" stroke="#C9A227" stroke-width="2"/></svg></span><span>Leave with one practical action to take next.</span></li>
       </ul>
 
       <div class="card" style="margin-top:30px">
